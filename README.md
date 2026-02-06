@@ -6,7 +6,7 @@ Este projeto implementa um sistema de Machine Learning para classificação da q
 
 ## Dataset
 
-**Fonte**: Wine Quality Dataset - Vinho Tinto  
+**Fonte**: [Wine Quality Dataset - Vinho Tinto](https://archive.ics.uci.edu/dataset/186/wine+quality)  
 **Arquivo**: `winequality-red.csv`
 
 ### Características do Dataset
